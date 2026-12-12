@@ -1,0 +1,14 @@
+# Massive data: never commit it
+data/raw/
+data/events/
+*.parquet
+
+# outputs of a run (rebuilt by the notebook)
+mlflow.db
+mlruns/
+models/
+reports/
+
+.venv/
+__pycache__/
+.pytest_cache/

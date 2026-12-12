@@ -1,0 +1,7 @@
+# Google Colab: only what Colab doesn't already have. Colab's own numpy, pandas,
+# scikit-learn, matplotlib and pyarrow are kept, to avoid version clashes.
+# Same versions as requirements.txt (the local runs), so results match.
+lightgbm==4.7.0
+optuna==5.1.0
+mlflow==3.18.0
+pytest==9.2.0
